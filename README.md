@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 👨‍💻 About Me:
 Programando desde casa, mis repositorios son privados pero si debe empezar a trabajar los públicos.
 
 ## 🌐 Socials:
