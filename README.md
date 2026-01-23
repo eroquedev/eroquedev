@@ -6,7 +6,7 @@ Actualmente me desempeño principalmente como **desarrollador backend**, trabaja
 
 - Desarrollo de **backends y APIs REST** utilizando **Node.js y NestJS**
 - Desarrollo de **aplicaciones fullstack** con **Next.js**, utilizando el framework tanto para **frontend como backend** en proyectos pequeños y específicos
-- Integración de **pasarelas de pago** como **Kulki y EasyPay**
+- Integración de **pasarelas de pago** como **Culqi y Izipay**
 - Creación de **páginas web sencillas y eficientes** con **Astro**
 - Implementación de **facturación electrónica**, incluyendo:
   - Generación de comprobantes (boletas y facturas)
