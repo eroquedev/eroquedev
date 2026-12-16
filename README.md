@@ -1,37 +1,43 @@
-# 👋 Eduardo Roque
+# ¡Hola! Soy Eduardo Roque (`@eroquedev`) 👋
 
-### 🚀 En qué estoy trabajando actualmente
+**Desarrollador de Software · Constructor de Sistemas, DevOps & IA**
 
-Actualmente me desempeño principalmente como **desarrollador backend**, trabajando de forma activa en proyectos productivos y repositorios privados.
+Mucho gusto. Soy técnico titulado en desarrollo de software y actualmente curso Ingeniería de Sistemas como complemento a la experiencia que ya vengo aplicando en el trabajo. Además, voy a estudiar ciberseguridad, porque me interesa mucho cómo fortalecer la seguridad dentro de las empresas.
 
-- Desarrollo de **backends y APIs REST** utilizando **Node.js y NestJS**
-- Desarrollo de **aplicaciones fullstack** con **Next.js**, utilizando el framework tanto para **frontend como backend** en proyectos pequeños y específicos
-- Integración de **pasarelas de pago** como **Culqi y Izipay**
-- Creación de **páginas web sencillas y eficientes** con **Astro**
-- Implementación de **facturación electrónica**, incluyendo:
-  - Generación de comprobantes (boletas y facturas)
-  - Envío y validación de comprobantes electrónicos con **SUNAT**
-- **Automatización de procesos** utilizando **n8n**, incluyendo:
-  - Envío automático de facturas a clientes
-  - Flujos de comunicación para negocios de delivery
-  - Integración con **WhatsApp Business API (Meta)** para envío de mensajes transaccionales (ubicación, notificaciones, estado de pedidos)
-- **Administración y configuración de servidores Linux** para distintos clientes
-- Despliegue de aplicaciones en producción utilizando **Docker**
-- Gestión y optimización de **bases de datos PostgreSQL**
-- Exploración y despliegue continuo de **servicios autoalojados y dockerizados**, utilizando herramientas como **Coolify**, evaluando nuevas soluciones (VPNs, APIs, servicios internos y web) para su uso en entornos reales
-- Automatización de tareas y flujos operativos del sistema
+En mi día a día me encargo de todo el ciclo: desde construir sistemas completos y migrar aplicaciones a otros lenguajes —lo último que hice en migración fue con Rust— hasta desplegar en distintas plataformas, administrar los servidores y cuidar su seguridad. Suelo trabajar con TypeScript, PostgreSQL, Linux y Docker, apoyándome en IA para avanzar más ágil; de hecho, por si te sirve para tus proyectos, dejé público mi skill para orquestar agentes de IA: [**multi-agent-architect**](https://github.com/eroquedev/multi-agent-architect).
 
-# 💻 Tech Stack:
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=c-sharp&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=flat&logo=npm&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=flat&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=flat&logo=Raspberry-Pi) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat&logo=Trello&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=flat&logo=microsoft%20sql%20server&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=eroquedev&theme=gotham&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=eroquedev&theme=gotham&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=eroquedev&theme=gotham&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=eroquedev&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eroquedev)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=eroquedev&icon=2&color=8)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🛠️ Stack
+
+**Lenguajes**<br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Rust](https://img.shields.io/badge/Rust-161B22?style=flat-square&logo=rust&logoColor=FFFFFF)
+![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
+
+**Backend & Datos**<br/>
+![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Bun](https://img.shields.io/badge/Bun-161B22?style=flat-square&logo=bun&logoColor=FBF0DF)
+![NestJS](https://img.shields.io/badge/NestJS-161B22?style=flat-square&logo=nestjs&logoColor=E0234E)
+![Prisma](https://img.shields.io/badge/Prisma-161B22?style=flat-square&logo=prisma&logoColor=FFFFFF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=FF4438)
+
+**DevOps & Infraestructura**<br/>
+![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624)
+![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED)
+![Nginx](https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=009639)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF)
+![Bash](https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnubash&logoColor=4EAA25)
+![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
+
+**Frontend & Móvil**<br/>
+![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![Astro](https://img.shields.io/badge/Astro-161B22?style=flat-square&logo=astro&logoColor=BC52EE)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Vite](https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF)
+![Kotlin](https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=7F52FF)
