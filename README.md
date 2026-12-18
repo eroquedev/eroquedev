@@ -1,8 +1,8 @@
 # ¡Hola! Soy Eduardo Roque 👋
 
-Mucho gusto. Terminé la carrera técnica de desarrollo de software y actualmente estudio Ingeniería de Sistemas. Además, voy a estudiar ciberseguridad, porque me interesa mucho cómo fortalecer la seguridad dentro de las empresas.
+Mucho gusto. Cuento con título técnico en desarrollo de software y actualmente curso Ingeniería de Sistemas. También voy a estudiar ciberseguridad, porque me interesa mucho cómo fortalecer la seguridad dentro de las empresas.
 
-En mi día a día me encargo de todo el ciclo: desde construir sistemas completos y migrar aplicaciones a otros lenguajes —lo último que hice en migración fue con Rust— hasta desplegar en distintas plataformas, administrar los servidores y cuidar su seguridad. Suelo trabajar con TypeScript, PostgreSQL, Linux y Docker, apoyándome en IA para avanzar más ágil; de hecho, por si te sirve para tus proyectos, dejé público mi skill para orquestar agentes de IA: [**multi-agent-architect**](https://github.com/eroquedev/multi-agent-architect).
+En mi día a día me encargo de todo el ciclo: desde construir sistemas completos y migrar aplicaciones a otros lenguajes —lo último que hice en migración fue con Rust— hasta desplegar en distintas plataformas, administrar los servidores y cuidar su seguridad. Suelo trabajar con TypeScript, PostgreSQL, Linux y Docker, apoyándome en IA y probando herramientas open source útiles que incorporo a mis entornos (las voy guardando en mis [**stars**](https://github.com/eroquedev?tab=stars)). Por si te sirve para tus proyectos, también dejé público mi skill para orquestar agentes de IA: [**multi-agent-architect**](https://github.com/eroquedev/multi-agent-architect).
 
 ---
 
