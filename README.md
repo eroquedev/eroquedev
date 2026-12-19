@@ -1,6 +1,6 @@
 # ¡Hola! 👋
 
-En mi día a día me encargo de todo el ciclo de un sistema: construirlo, migrar aplicaciones a otros lenguajes (lo último que hice fue con **Rust**), desplegarlo, administrar los servidores y cuidar su seguridad. Trabajo principalmente con **TypeScript**, **PostgreSQL**, **Linux** y **Docker**, apoyándome en IA.
+En mi día a día me encargo de todo el ciclo de un sistema: construirlo, desplegarlo, administrar los servidores y cuidar su seguridad. Cuando hace falta, también migro aplicaciones a otros lenguajes. Trabajo principalmente con **TypeScript**, **PostgreSQL**, **Linux** y **Docker**, apoyándome en IA.
 
 También voy probando herramientas open source útiles que incorporo a mis entornos y las guardo en mis [**stars**](https://github.com/eroquedev?tab=stars). Por si te sirve para tus proyectos, dejé público mi skill para orquestar agentes de IA: [**multi-agent-architect**](https://github.com/eroquedev/multi-agent-architect).
 
@@ -9,7 +9,7 @@ Cuento con título técnico en desarrollo de software, actualmente curso Ingenie
 <details>
 <summary>Read in English</summary>
 
-Day to day, I handle the full lifecycle of a system: building it, migrating applications to other languages (most recently with **Rust**), deploying, managing servers, and keeping them secure. I mostly work with **TypeScript**, **PostgreSQL**, **Linux**, and **Docker**, using AI along the way.
+Day to day, I handle the full lifecycle of a system: building it, deploying it, managing the servers, and keeping it secure. When needed, I also migrate applications to other languages. I mostly work with **TypeScript**, **PostgreSQL**, **Linux**, and **Docker**, using AI along the way.
 
 I also test useful open-source tools to bring into my setups and save them in my [**stars**](https://github.com/eroquedev?tab=stars). In case it's useful for your projects, I published my AI agent orchestration skill: [**multi-agent-architect**](https://github.com/eroquedev/multi-agent-architect).
 
