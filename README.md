@@ -1,8 +1,21 @@
-# ¡Hola! Soy Eduardo Roque 👋
+# ¡Hola! 👋
 
-Mucho gusto. Cuento con título técnico en desarrollo de software y actualmente curso Ingeniería de Sistemas. También voy a estudiar ciberseguridad, porque me interesa mucho cómo fortalecer la seguridad dentro de las empresas.
+En mi día a día me encargo de todo el ciclo de un sistema: construirlo, migrar aplicaciones a otros lenguajes (lo último que hice fue con **Rust**), desplegarlo, administrar los servidores y cuidar su seguridad. Trabajo principalmente con **TypeScript**, **PostgreSQL**, **Linux** y **Docker**, apoyándome en IA.
 
-En mi día a día me encargo de todo el ciclo: desde construir sistemas completos y migrar aplicaciones a otros lenguajes —lo último que hice en migración fue con Rust— hasta desplegar en distintas plataformas, administrar los servidores y cuidar su seguridad. Suelo trabajar con TypeScript, PostgreSQL, Linux y Docker, apoyándome en IA y probando herramientas open source útiles que incorporo a mis entornos (las voy guardando en mis [**stars**](https://github.com/eroquedev?tab=stars)). Por si te sirve para tus proyectos, también dejé público mi skill para orquestar agentes de IA: [**multi-agent-architect**](https://github.com/eroquedev/multi-agent-architect).
+También voy probando herramientas open source útiles que incorporo a mis entornos y las guardo en mis [**stars**](https://github.com/eroquedev?tab=stars). Por si te sirve para tus proyectos, dejé público mi skill para orquestar agentes de IA: [**multi-agent-architect**](https://github.com/eroquedev/multi-agent-architect).
+
+Cuento con título técnico en desarrollo de software, actualmente curso Ingeniería de Sistemas y voy a estudiar **ciberseguridad** porque me interesa fortalecer la seguridad dentro de las empresas.
+
+<details>
+<summary>Read in English</summary>
+
+Day to day, I handle the full lifecycle of a system: building it, migrating applications to other languages (most recently with **Rust**), deploying, managing servers, and keeping them secure. I mostly work with **TypeScript**, **PostgreSQL**, **Linux**, and **Docker**, using AI along the way.
+
+I also test useful open-source tools to bring into my setups and save them in my [**stars**](https://github.com/eroquedev?tab=stars). In case it's useful for your projects, I published my AI agent orchestration skill: [**multi-agent-architect**](https://github.com/eroquedev/multi-agent-architect).
+
+I hold a technical degree in software development, I'm currently studying Systems Engineering, and I'm going to study **cybersecurity** because strengthening security inside companies really interests me.
+
+</details>
 
 ---
 
